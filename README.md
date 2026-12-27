@@ -8,17 +8,10 @@
 - 🤖 Exploring MCP and agentic pipelines
 - 🎯 Goal: SDE / Agentic AI Engineer
 
-## 🚀 Projects
-- **Ravindra IAS v2**: client site replacing WordPress; Lighthouse 99 Performance, 100 SEO
-- **[BMW M4](https://bmw-m4-flax.vercel.app)**: landing page on Vercel
-- **TravelIn**: React/TypeScript travel app unifying 4 REST APIs with Supabase (team of 3)
-
 ## 📊 GitHub Stats
-<a href="https://github.com/ui-gaurav">GitHub</a>
-
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=ui-gaurav&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=ui-gaurav&mode=dark&v=2026-11-11" width="100%" alt="About Gaurav Arya: Software Developer | Computer Science and Design student at Madhav Institute of Technology and Science" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=ui-gaurav&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=ui-gaurav&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
 ## 🛠️ Languages & Tools
@@ -62,5 +55,5 @@
 ## 🔗 Connect with Me
 <p align="center">
   <a href="https://www.linkedin.com/in/gaurav-arya-763513373/"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" /></a>
-  <a href="mailto:itzguarav57@gmail.com"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40" /></a>
+  <a href="mailto:itzgaurav57@gmail.com"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40" /></a>
 </p>
