@@ -9,12 +9,10 @@
 - 🎯 Goal: SDE / Agentic AI Engineer
 
 ## 📊 GitHub Stats
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=ui-gaurav&theme=github-dark&mode=dark" width="100%" alt="GitHub stats" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=ui-gaurav&theme=github-dark&mode=dark" width="100%" alt="Contribution activity" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=ui-gaurav&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=ui-gaurav&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
 ## 🛠️ Languages & Tools
 
