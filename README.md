@@ -4,7 +4,7 @@
 
 ## 📌 About Me
 - 🎓 B.Tech CS & Design, MITS Gwalior (2025–2029)
-- 💻 Frontend: TypeScript, React, Next.js, Tailwind CSS
+- 🌱 Open Source Contributor
 - 🤖 Exploring MCP and agentic pipelines
 - 🎯 Goal: SDE / Agentic AI Engineer
 
