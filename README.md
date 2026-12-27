@@ -9,10 +9,12 @@
 - 🎯 Goal: SDE / Agentic AI Engineer
 
 ## 📊 GitHub Stats
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=ui-gaurav&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=ui-gaurav&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=ui-gaurav&theme=github-dark&mode=dark" width="100%" alt="GitHub stats" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ui-gaurav&theme=github-dark&mode=dark" width="100%" alt="Contribution activity" />
+</p>
 
 ## 🛠️ Languages & Tools
 
@@ -49,6 +51,7 @@
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" />
   <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=aws" alt="AWS" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/vercel/888888" alt="Vercel" width="48" height="48" />
 </p>
 
