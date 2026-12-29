@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=2E86AB&center=true&vCenter=true&width=600&lines=Hey!+I'm+Gaurav+Arya;Computer+Science+%26+Design+Student;Software+Developer" alt="Typing intro" />
 </p>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<img src="./local.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
 - 🎓 B.Tech CS & Design, MITS Gwalior (2025–2029)
